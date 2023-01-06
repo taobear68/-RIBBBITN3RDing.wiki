@@ -1,0 +1,7 @@
+Welcome to the -RIBBBITN3RDing wiki!
+
+What is RIBBBITN3RDing?  Well... it's my place to share projects I'm working on with all you nice folks.  I'm an Open Source fan and have been for about 25 years.  I prefer Open Source tools when they're available.
+
+This particular repository is my "scratch pad"/"incubator" repo.  Baby projects, and projects which are still amorphous and blobular will be found here.  Once something reaches some level of stability in its shape and direction, I'll spin it off into its own repository.
+
+The inaugural project is RMVOD... RIBBBITmedia Video On Demand.  This started as a way to access my video library from any machine on my network.  Previously I'd used NFS shares, and local instances of VLC, but that became something of a pain in the neck, as finding particular videos became more of a pain in the neck, and the lack of metadata was bringing me down.    Since HTML5 includes media players, I thought this might be the time for me to start a web-based VOD project.  RMVOD uses a MariaDB/Python/Flask backend and Javascript in the browser to deliver a fairly clean, low-overhead video watching experience.  Maintenance of the database is still a little wonky, but things are improving.  Documentation is definitely lacking.  ...and installation/setup is entirely manual (but shouldn't be too hard to figure out if you've done Apache and MariaDB setup before) ...that's why it's in this repository instead of its own.
